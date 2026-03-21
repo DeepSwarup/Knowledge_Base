@@ -11,7 +11,7 @@ import java.util.Date;
 @Component
 public class JwtUtil {
 
-    private final String jwtSecret = "MySuperSecretKeyForJWTGeneration12345"; // >=32 chars
+    private static final String jwtSecret = "MySuperSecretKeyForJWTGeneration12345"; // >=32 chars
     private final long jwtExpirationMs = 24 * 60 * 60 * 1000; // 24 hours
 
     private final Key key = Keys.hmacShaKeyFor(jwtSecret.getBytes());
